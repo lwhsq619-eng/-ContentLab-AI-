@@ -1,0 +1,14 @@
+INFO:     Started server process [14444]
+INFO:     Waiting for application startup.
+2026-12-06 16:12:22,519 INFO app.main 图语 API 启动
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-06 16:13:39,152 INFO app.api.routes.auth Authentication event=login result=success user_id=1
+2026-12-06 16:14:03,627 INFO app.api.routes.auth Authentication event=logout result=success
+2026-12-06 16:18:19,272 INFO app.api.routes.auth Authentication event=login result=success user_id=1
+2026-12-06 16:18:21,655 INFO app.api.routes.auth Authentication event=logout result=success
+2026-12-06 16:21:34,225 INFO app.api.routes.auth Authentication event=login result=success user_id=1
+2026-12-06 16:28:29,953 INFO app.api.routes.auth Authentication event=logout result=success
+2026-12-06 16:28:41,908 INFO app.api.routes.auth Authentication event=admin_login result=success user_id=3
+2026-12-06 16:29:20,217 INFO app.api.routes.auth Authentication event=logout result=success
+2026-12-06 16:29:39,491 INFO app.api.routes.auth Authentication event=login result=success user_id=1

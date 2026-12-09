@@ -1,0 +1,106 @@
+{
+  "account": {
+    "email": "demo@aistudio.com",
+    "password": "Demo123456"
+  },
+  "products": [
+    {
+      "sku": "konka-shaver",
+      "name": "康佳 KONKA 三刀头电动剃须刀",
+      "price": "¥299",
+      "selling_points": [
+        "三刀头旋转贴面结构",
+        "金属质感蓝色机身",
+        "电源、模式、旅行锁三键操作",
+        "机身带电量指示图标"
+      ],
+      "specifications": "刀头结构：三刀头旋转式；机身：金属质感外壳；按键：电源、模式、旅行锁；指示：电量图标。",
+      "theme": "midnight",
+      "images": ["konka-shaver-front.jpg", "konka-shaver-side.jpg"]
+    },
+    {
+      "sku": "armani-foundation",
+      "name": "GIORGIO ARMANI Luminous Silk 柔光粉底液",
+      "price": "¥620",
+      "selling_points": [
+        "luminous silk 柔光妆效命名",
+        "透明玻璃瓶身搭配黑色瓶盖",
+        "瓶身 GIORGIO ARMANI 标识",
+        "阿玛尼经典 GA 徽标"
+      ],
+      "specifications": "品类：液体粉底；外观：透明玻璃瓶身、黑色瓶盖；标识：GIORGIO ARMANI、GA 徽标。",
+      "theme": "amber",
+      "images": ["armani-foundation.jpg"]
+    },
+    {
+      "sku": "armani-blush",
+      "name": "GIORGIO ARMANI 柔粉色腮红",
+      "price": "¥480",
+      "selling_points": [
+        "柔粉色粉体",
+        "黑色圆形粉盒",
+        "粉体压印 GA 徽标",
+        "镜面开合设计"
+      ],
+      "specifications": "品类：腮红；外观：黑色圆形粉盒；粉体：柔粉色、GA 压纹。",
+      "theme": "sage",
+      "images": ["armani-blush.jpg"]
+    },
+    {
+      "sku": "pink-sweater",
+      "name": "粉色绞花半拉链针织衫",
+      "price": "¥399",
+      "selling_points": [
+        "立体绞花编织纹理",
+        "半拉链立领设计",
+        "罗纹袖口与下摆",
+        "柔和浅粉配色"
+      ],
+      "specifications": "款式：套头针织衫；领型：半拉链立领；纹理：绞花；细节：罗纹袖口与下摆。",
+      "theme": "amber",
+      "images": ["pink-sweater-front.jpg", "pink-sweater-back.jpg"]
+    },
+    {
+      "sku": "jil-sander-blazer",
+      "name": "JIL SANDER 粉色肌理西装外套",
+      "price": "¥4,980",
+      "selling_points": [
+        "粉色肌理感面料",
+        "翻领单排扣设计",
+        "前侧双口袋",
+        "JIL SANDER 领标"
+      ],
+      "specifications": "款式：西装外套；门襟：单排扣；颜色：浅粉；细节：翻领、前侧口袋、JIL SANDER 领标。",
+      "theme": "sage",
+      "images": ["jil-sander-blazer.jpg"]
+    },
+    {
+      "sku": "beige-pants",
+      "name": "米色直筒长裤",
+      "price": "¥459",
+      "selling_points": [
+        "米色斜纹面料",
+        "直筒宽松版型",
+        "前侧插袋",
+        "腰头调节袢"
+      ],
+      "specifications": "版型：直筒；颜色：米色；细节：前侧插袋、腰头调节袢、门襟拉链。",
+      "theme": "midnight",
+      "images": ["beige-pants.jpg"]
+    },
+    {
+      "sku": "lenovo-headphones",
+      "name": "联想 Lenovo 头戴式蓝牙耳机",
+      "price": "¥399",
+      "selling_points": [
+        "头戴包耳式设计",
+        "银白配色",
+        "Lenovo 品牌标识",
+        "金属质感伸缩头梁"
+      ],
+      "specifications": "类型：头戴式耳机；外观：银白配色、包耳式耳罩；标识：Lenovo。",
+      "theme": "sage",
+      "images": ["lenovo-headphones.jpg"]
+    }
+  ]
+}

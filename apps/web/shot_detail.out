@@ -1,0 +1,5 @@
+browserContext.newPage: Target crashed 
+    at C:\Users\19082\Desktop\www\apps\web\shot_detail.js:57:30 {
+  log: [],
+  name: 'Error'
+}

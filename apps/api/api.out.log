@@ -1,0 +1,633 @@
+INFO:     Started server process [12396]
+INFO:     Waiting for application startup.
+2026-12-06 12:14:39,055 INFO app.main 图语 API 启动
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51594 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51596 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51605 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 401 Unauthorized
+2026-12-06 12:15:37,196 INFO app.api.routes.auth Authentication event=captcha result=failure
+INFO:     127.0.0.1:51612 - "POST /api/v1/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61738 - "POST /api/v1/auth/login HTTP/1.1" 422 Unprocessable Content
+2026-12-06 13:43:31,280 INFO app.api.routes.auth Authentication event=captcha result=failure
+INFO:     127.0.0.1:56562 - "POST /api/v1/auth/login HTTP/1.1" 400 Bad Request
+2026-12-06 13:44:08,989 INFO app.api.routes.auth Authentication event=captcha result=failure
+INFO:     127.0.0.1:49260 - "POST /api/v1/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52144 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61088 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56194 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56230 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56231 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56232 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56233 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56285 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56289 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56288 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56287 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56286 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54569 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54572 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54573 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54571 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54570 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55033 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55034 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55035 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55037 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55036 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60994 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61004 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61005 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61006 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61003 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61001 - "GET /api/v1/ai-apps/jobs?app_id=detail-sheet HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61002 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61013 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61014 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61015 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61016 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64842 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64843 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64844 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64845 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64846 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65147 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64244 - "GET /api/v1/stats/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65418 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65419 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65416 - "GET /api/v1/ai-apps/jobs?app_id=detail-sheet HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65420 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65417 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65421 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58741 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58743 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58742 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52433 - "GET /api/v1/product-pages/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60817 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+2026-12-06 14:14:06,864 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60830 - "POST /api/v1/product-images/analyze HTTP/1.1" 200 OK
+2026-12-06 14:14:17,307 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 14:14:17,798 INFO httpx HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54442 - "POST /api/v1/product-pages HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53483 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58854 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52904 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62927 - "GET /api/v1/ai-apps/jobs?app_id=detail-sheet HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52440 - "GET /api/v1/ai-apps HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64095 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63451 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63454 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63455 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63453 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63456 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54533 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54540 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54539 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54537 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54538 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64619 - "GET /api/v1/ai-apps/jobs/36 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /api/v1/ai-apps/jobs/36/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64621 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64623 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64630 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64637 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64635 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51963 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49855 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49184 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49854 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50575 - "GET /api/v1/product-pages/14 HTTP/1.1" 200 OK
+2026-12-06 14:39:19,455 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61597 - "POST /api/v1/product-images/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53095 - "POST /api/v1/ai-apps/detail-sheet/run HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49808 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49807 - "PUT /api/v1/ai-apps/jobs/40/listing HTTP/1.1" 200 OK
+2026-12-06 14:39:23,428 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:39:24,419 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:39:24,800 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/run/ai-app/2009248572398637058 "HTTP/1.1 200 OK"
+2026-12-06 14:39:24,984 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53128 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61826 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:30,364 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49200 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61008 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:35,746 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58686 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50830 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:41,077 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59458 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:46,378 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64646 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49992 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:51,713 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53280 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:39:57,051 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61333 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50351 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:02,617 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:55530 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:07,913 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:55772 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61946 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:13,262 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61397 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:18,568 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54432 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:24,085 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58973 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51524 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:29,424 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51176 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:34,773 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60765 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:40,122 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54624 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50782 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:45,829 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:55393 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:51,174 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52001 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:40:56,494 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59250 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:01,804 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62639 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:07,112 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50496 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:12,468 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57447 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58384 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:17,828 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50591 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:23,163 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51267 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50590 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:28,548 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58473 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:33,926 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59694 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:39,342 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49407 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59858 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:44,716 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64761 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50207 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:50,024 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53103 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:41:55,327 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58870 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62654 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:00,679 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50512 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51068 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:06,000 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62429 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60824 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:11,313 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50671 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:16,637 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56041 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:22,000 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49937 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64303 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:27,343 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56883 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:32,666 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56590 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:37,985 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:42:38,480 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00006_peigm_1796539285.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52165 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:40,968 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00007_ymapf_1796539286.png "HTTP/1.1 200 OK"
+2026-12-06 14:42:42,362 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00008_tefzc_1796539287.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:63693 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:43,793 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00009_ytdtj_1796539289.png "HTTP/1.1 200 OK"
+2026-12-06 14:42:45,123 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00010_ilrmb_1796539290.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58623 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+2026-12-06 14:42:49,464 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00011_pnlfm_1796539327.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60440 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53390 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49676 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55790 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61960 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61514 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64554 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64235 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64344 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51619 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55232 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54086 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49730 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65185 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64088 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56930 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63928 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52909 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50187 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62739 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52205 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57707 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56634 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55128 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54587 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61107 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49927 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61056 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61057 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49279 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55458 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55463 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65024 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65025 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65022 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65023 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /api/v1/stats/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56005 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53102 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53101 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53103 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64921 - "GET /api/v1/assets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57020 - "GET /api/v1/uploads/images/style-beige-poster.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50062 - "GET /api/v1/uploads/images/77e0b19a362048c7ac8711907902c129.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET /api/v1/uploads/images/f366e3c0536c4be7a0c508f06b497d70.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50063 - "GET /api/v1/uploads/images/2c82130b289f43e5a51d3f2a69561e7f.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50065 - "GET /api/v1/uploads/images/fb9b7e61029848e595227429923e83a9.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/v1/uploads/images/7b3bbd404bad488da05aa18cfec9a94d.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58723 - "GET /api/v1/uploads/images/b4adbacd54fe4206a75235dfd31f33e4.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/v1/uploads/images/274b032a594a4b899b482e53bcbd2b53.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /api/v1/uploads/images/97ebcf58646e4c048dc6b5d857ea91cf.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55285 - "GET /api/v1/uploads/images/83abb9d1144441d1ad9b29d7ccc79b01.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55286 - "GET /api/v1/uploads/images/2cf4e6d88fce437e964fd353bdd77432.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52791 - "GET /api/v1/uploads/images/c70128b0c4b546d48e431e68108396ef.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60807 - "GET /api/v1/uploads/images/833e2acffd0f446e90a5b9621f5db241.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51127 - "GET /api/v1/uploads/images/6710e18e40374580bd6da12289ea0160.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/uploads/images/ae502ece8b8346df926963907d0b61c5.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53208 - "GET /api/v1/uploads/images/aebad32a56e549fa88e9152e6ee5b1db.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61537 - "GET /api/v1/uploads/images/d0c5e83cd1a84f5e9a9983e0d6baab23.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61538 - "GET /api/v1/uploads/images/c9fac9cd280a4a878b7652eb5f9aa82b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63367 - "GET /api/v1/uploads/images/190612b91e1b4205b0878ccb0a48a8c7.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63368 - "GET /api/v1/uploads/images/421626592e95449a8653b27bdf3eb552.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63369 - "GET /api/v1/uploads/images/f691a98dfbc445f0894b3e26e689a7ee.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55104 - "GET /api/v1/uploads/images/6f60e083387c449fb5b1d87b1e90e60c.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61536 - "GET /api/v1/uploads/images/a544a131a1e04ddc9bd8228c4b718d91.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60893 - "GET /api/v1/uploads/images/ef8e45b0eb474b16825e185066ae0eda.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54575 - "GET /api/v1/uploads/images/e969846956934c90b94a803858d2107a.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54576 - "GET /api/v1/uploads/images/f62e9727eb1d4b77ade14b5b9b8c4232.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51984 - "GET /api/v1/uploads/images/f23ceec6292f4b63ba2c4900b91a52f1.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51985 - "GET /api/v1/uploads/images/5690f4c1ea034848b77703828c849398.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58004 - "GET /api/v1/uploads/images/e31e41860385482c97067ddcb2382a85.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60939 - "GET /api/v1/uploads/images/f602fc08323b40d0b31b9e3af82d7a0f.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /api/v1/uploads/images/79045118e17b45ec8524ba55a56ae995.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61182 - "GET /api/v1/uploads/files/a7af8dc7602d483fa467367ada7d2b6a.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:61183 - "GET /api/v1/uploads/files/0a942830fccb48558c0efbba08cb03b2.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60941 - "GET /api/v1/uploads/files/d1f02e7130184e98b659f10ef1cf8d8b.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:49675 - "GET /api/v1/uploads/files/4455178b12ed451cab06caf9d9591ab5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:62074 - "GET /api/v1/uploads/files/a7af8dc7602d483fa467367ada7d2b6a.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:62075 - "GET /api/v1/uploads/files/0a942830fccb48558c0efbba08cb03b2.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60592 - "GET /api/v1/uploads/files/d73b19ad0bb04657a950b8646384c1a5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60593 - "GET /api/v1/uploads/files/d1f02e7130184e98b659f10ef1cf8d8b.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60594 - "GET /api/v1/uploads/files/4455178b12ed451cab06caf9d9591ab5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60595 - "GET /api/v1/uploads/files/9ea80169993c4fe8a41d4d86aa055be5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60715 - "GET /api/v1/uploads/files/d73b19ad0bb04657a950b8646384c1a5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52601 - "GET /api/v1/uploads/files/9ea80169993c4fe8a41d4d86aa055be5.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60532 - "GET /api/v1/uploads/files/9c4027de06644fda9de921e12b9cd956.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60679 - "GET /api/v1/uploads/files/2b08959c86584f558bbb6f05bf195ac0.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:50346 - "GET /api/v1/uploads/files/0690bbfef1c1465ea175c33f115784c8.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60680 - "GET /api/v1/uploads/files/f57be421e56d469aa70338af12d56c34.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:50347 - "GET /api/v1/uploads/files/858b3e2b700344698d068853449b8e47.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58319 - "GET /api/v1/uploads/files/f57be421e56d469aa70338af12d56c34.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:59941 - "GET /api/v1/uploads/files/f85064ae255f4210b594f82aacc03b61.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:59942 - "GET /api/v1/uploads/files/017bb2a88226458fb79b418c96afb319.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:59944 - "GET /api/v1/uploads/files/645cd98ad83245ababb87472e98266b6.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:59943 - "GET /api/v1/uploads/files/858b3e2b700344698d068853449b8e47.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58415 - "GET /api/v1/uploads/files/2f8afa3c46a34f8db2eaffd5b07dc86b.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60325 - "GET /api/v1/uploads/files/017bb2a88226458fb79b418c96afb319.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:59821 - "GET /api/v1/uploads/files/ecb1b6c37f664ca19d6b981745bad1c1.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64243 - "GET /api/v1/uploads/files/ac401570bb564ee7bee0f9e393db09fc.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:54775 - "GET /api/v1/uploads/files/e7b36950207b4f928427c8d45328bda5.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64244 - "GET /api/v1/uploads/files/ee2b651ce6da4a22b4a99fa25f4a681e.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64246 - "GET /api/v1/uploads/files/b06737b9812e4e0cb6dd83511acedfc7.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64245 - "GET /api/v1/uploads/files/62f32cdac6db49589d49f5847cc18337.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:65115 - "GET /api/v1/uploads/files/f9a5bc5a81e345e8a007b8cc7f8b21af.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64635 - "GET /api/v1/uploads/files/98207b791ccc4a329f703fea4d560770.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64636 - "GET /api/v1/uploads/files/ea30a15c4af04f4b908e1830aa520556.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52242 - "GET /api/v1/uploads/files/36f0c598be2349368e45a91eb19da6f5.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52243 - "GET /api/v1/uploads/files/368424c04fc2421383cf351820f21dc5.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52244 - "GET /api/v1/uploads/files/893af3e771594655a18086ea0430ccd5.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:54771 - "GET /api/v1/uploads/files/0c3499de900047a4b68b50bfd9b69c7f.webm HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52687 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56606 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53339 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55872 - "GET /api/v1/assets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60529 - "GET /api/v1/uploads/images/71c7bf31c2bc40cd98f5913b22046a8b.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60527 - "GET /api/v1/uploads/images/cb15261de9014fb996c105e828fc44ac.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60528 - "GET /api/v1/uploads/images/78b3ac8424b449558480495f4bce318b.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51918 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51919 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51917 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51916 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60671 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54203 - "GET /api/v1/assets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58872 - "GET /api/v1/uploads/images/cb15261de9014fb996c105e828fc44ac.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58802 - "GET /api/v1/uploads/images/78b3ac8424b449558480495f4bce318b.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61165 - "GET /api/v1/uploads/images/71c7bf31c2bc40cd98f5913b22046a8b.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63589 - "GET /api/v1/uploads/files/a7af8dc7602d483fa467367ada7d2b6a.wav HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:50770 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63054 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63055 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63053 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50305 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55224 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57985 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:60805 - "GET /api/v1/uploads/images/9aa7bfd29aa540e792cdb619ce937153.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60803 - "GET /api/v1/uploads/images/485f54ead6414d07943310afc07412ca.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60804 - "GET /api/v1/uploads/images/f58c307d01f649c8800c78b16d2a3e19.png HTTP/1.1" 200 OK
+2026-12-06 14:46:13,412 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 14:46:18,520 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 14:46:25,448 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54583 - "POST /api/v1/product-images/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "POST /api/v1/ai-apps/detail-sheet/run HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54285 - "GET /api/v1/ai-apps/jobs/41 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54284 - "PUT /api/v1/ai-apps/jobs/41/listing HTTP/1.1" 200 OK
+2026-12-06 14:46:36,181 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:46:36,830 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:46:37,211 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:46:37,643 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/run/ai-app/2009248572398637058 "HTTP/1.1 200 OK"
+2026-12-06 14:46:37,810 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62995 - "GET /api/v1/ai-apps/jobs/41 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64853 - "GET /api/v1/ai-apps/jobs/41 HTTP/1.1" 200 OK
+2026-12-06 14:46:43,172 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:46:48,547 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:46:53,901 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:46:59,405 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:04,733 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:10,082 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:15,388 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:20,744 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:26,176 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:31,877 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:37,216 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:42,656 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:47,979 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:53,365 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:47:58,727 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54450 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54453 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54455 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54458 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54456 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54457 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+2026-12-06 14:48:04,082 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:09,450 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:14,800 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:20,125 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:25,513 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:30,852 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:36,822 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 14:48:37,349 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00001_pzcos_1796539666.png "HTTP/1.1 200 OK"
+2026-12-06 14:48:38,454 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00002_jdihr_1796539667.png "HTTP/1.1 200 OK"
+2026-12-06 14:48:39,599 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00003_vctsb_1796539668.png "HTTP/1.1 200 OK"
+2026-12-06 14:48:40,788 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00004_khxza_1796539669.png "HTTP/1.1 200 OK"
+2026-12-06 14:48:41,985 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00005_ufsfp_1796539670.png "HTTP/1.1 200 OK"
+2026-12-06 14:48:45,149 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00006_pdivl_1796539693.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51487 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51498 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51499 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51500 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51497 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51496 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51502 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52812 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63960 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63974 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63973 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63975 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63972 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63971 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63977 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63985 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63986 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63989 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63990 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63987 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63988 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63123 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63134 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63135 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63136 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63133 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63132 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63138 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63144 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63148 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63149 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63146 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63150 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63147 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56215 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56216 - "GET /api/v1/stats/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63071 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63072 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63070 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63069 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62541 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56733 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64837 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64836 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64835 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53040 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63901 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51545 - "POST /api/v1/uploads/images HTTP/1.1" 201 Created
+INFO:     127.0.0.1:52940 - "GET /api/v1/uploads/images/c72e66dc7fd14a6382a7fc1638f0d40c.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52941 - "GET /api/v1/uploads/images/e8895b361e2d4359879b55b514baac77.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52939 - "GET /api/v1/uploads/images/d94386adb289462a935d620b6b5d888e.png HTTP/1.1" 200 OK
+2026-12-06 14:57:37,864 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 14:57:43,236 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 14:57:48,826 INFO httpx HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65274 - "POST /api/v1/product-images/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /api/v1/ai-apps/detail-sheet/run HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50861 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50860 - "PUT /api/v1/ai-apps/jobs/42/listing HTTP/1.1" 200 OK
+2026-12-06 14:57:58,280 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:57:58,524 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:57:58,890 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/media/upload/binary "HTTP/1.1 200 OK"
+2026-12-06 14:57:59,276 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/run/ai-app/2009248572398637058 "HTTP/1.1 200 OK"
+2026-12-06 14:57:59,408 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54676 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62450 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:04,674 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:55370 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:09,968 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62245 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50392 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:15,237 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62677 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53860 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:20,626 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51141 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55528 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:26,103 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50188 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:31,341 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49852 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56894 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:36,621 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54051 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65191 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:41,880 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64217 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61511 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:47,187 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53000 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:52,441 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57539 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64100 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:58:57,824 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61212 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61266 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:03,170 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60547 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:08,401 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58610 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:13,624 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61445 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60556 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:18,926 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54940 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65160 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:24,322 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52794 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:29,569 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62832 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:34,890 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54215 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51841 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:40,176 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64234 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:45,439 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60404 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:50,744 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59989 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52826 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 14:59:56,038 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57332 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:01,366 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52394 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:06,614 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65524 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:11,876 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53234 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:17,108 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60741 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57918 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:22,382 INFO httpx HTTP Request: POST https://www.runninghub.cn/openapi/v2/query "HTTP/1.1 200 OK"
+2026-12-06 15:00:22,961 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00007_uefae_1796540363.png "HTTP/1.1 200 OK"
+2026-12-06 15:00:24,292 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00008_fkemp_1796540364.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52020 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:25,653 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00009_qpauk_1796540365.png "HTTP/1.1 200 OK"
+2026-12-06 15:00:27,300 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00010_loolo_1796540366.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58595 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+2026-12-06 15:00:28,895 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00011_rqpmt_1796540368.png "HTTP/1.1 200 OK"
+2026-12-06 15:00:30,509 INFO httpx HTTP Request: GET https://rh-comfyui01.tos-cn-beijing.volces.com/095e4bbd04b93824bba484965eaa0fcd/output/ComfyUI_00012_lisef_1796540393.png "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65408 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59803 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58017 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57168 - "GET /api/v1/ai-apps/jobs/42/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57167 - "GET /api/v1/ai-apps/jobs/42/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57170 - "GET /api/v1/ai-apps/jobs/42/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57169 - "GET /api/v1/ai-apps/jobs/42/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57171 - "GET /api/v1/ai-apps/jobs/42/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60178 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60180 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60181 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60184 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60182 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60183 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52888 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52899 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52900 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52898 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52902 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52901 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52897 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52909 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52912 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52915 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52910 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52913 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52914 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61759 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61769 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61770 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61771 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61768 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61767 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61775 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61779 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61784 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61783 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61782 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61780 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61781 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50292 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50303 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50304 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50305 - "GET /api/v1/uploads/images/4f96983af87040d08123d136cf3ec08b.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50302 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50301 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50308 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50316 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50321 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50318 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50320 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50319 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58213 - "GET /api/v1/ai-apps/jobs/40/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58212 - "GET /api/v1/ai-apps/jobs/40/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58211 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58210 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58209 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59619 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53635 - "GET /api/v1/product-pages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /api/v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /api/v1/page-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/v1/uploads/images/d94386adb289462a935d620b6b5d888e.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61373 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60981 - "GET /api/v1/uploads/images/c72e66dc7fd14a6382a7fc1638f0d40c.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56538 - "GET /api/v1/uploads/images/e8895b361e2d4359879b55b514baac77.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52777 - "GET /api/v1/ai-apps/jobs/42 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52779 - "GET /api/v1/ai-apps/jobs/42/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52780 - "GET /api/v1/ai-apps/jobs/42/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52782 - "GET /api/v1/ai-apps/jobs/42/files/05.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52778 - "GET /api/v1/ai-apps/jobs/42/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52781 - "GET /api/v1/ai-apps/jobs/42/files/04.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60688 - "GET /api/v1/ai-apps HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52826 - "GET /api/v1/ai-apps/jobs?app_id=detail-sheet HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54769 - "GET /api/v1/ai-apps/jobs/42/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54770 - "GET /api/v1/ai-apps/jobs/42/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62206 - "GET /api/v1/ai-apps/jobs/42/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62208 - "GET /api/v1/ai-apps/jobs/41/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62209 - "GET /api/v1/ai-apps/jobs/41/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62207 - "GET /api/v1/ai-apps/jobs/41/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59555 - "GET /api/v1/ai-apps/jobs/40/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60829 - "GET /api/v1/ai-apps/jobs/40/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60830 - "GET /api/v1/ai-apps/jobs/40/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56643 - "GET /api/v1/ai-apps/jobs/36/files/01.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56644 - "GET /api/v1/ai-apps/jobs/36/files/02.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60608 - "GET /api/v1/ai-apps/jobs/36/files/03.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64760 - "GET /api/v1/ai-apps/jobs/40 HTTP/1.1" 200 OK

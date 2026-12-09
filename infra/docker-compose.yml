@@ -1,0 +1,120 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ai_studio}
+      POSTGRES_USER: ${POSTGRES_USER:-ai_studio}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ai_studio_dev}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ../apps/api
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DEBUG: ${DEBUG:-true}
+      POSTGRES_DB: ${POSTGRES_DB:-ai_studio}
+      POSTGRES_USER: ${POSTGRES_USER:-ai_studio}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ai_studio_dev}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-ai_studio}:${POSTGRES_PASSWORD:-ai_studio_dev}@db:5432/${POSTGRES_DB:-ai_studio}
+      SECRET_KEY: ${SECRET_KEY:-replace-with-a-random-secret-key}
+      SESSION_TTL_HOURS: ${SESSION_TTL_HOURS:-168}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+      REDIS_URL: redis://redis:6379/0
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-}
+      DIGITAL_HUMAN_PROVIDER: ${DIGITAL_HUMAN_PROVIDER:-mock}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      DASHSCOPE_REGION: ${DASHSCOPE_REGION:-cn-beijing}
+      TTS_PROVIDER: ${TTS_PROVIDER:-mock}
+      TTS_API_KEY: ${TTS_API_KEY:-}
+      PAYMENT_PROVIDER: ${PAYMENT_PROVIDER:-mock}
+      STORAGE_PROVIDER: ${STORAGE_PROVIDER:-local}
+      LOCAL_STORAGE_PATH: ${LOCAL_STORAGE_PATH:-./storage}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../apps/api:/app
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+  worker:
+    build:
+      context: ../apps/api
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DEBUG: ${DEBUG:-true}
+      POSTGRES_DB: ${POSTGRES_DB:-ai_studio}
+      POSTGRES_USER: ${POSTGRES_USER:-ai_studio}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ai_studio_dev}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-ai_studio}:${POSTGRES_PASSWORD:-ai_studio_dev}@db:5432/${POSTGRES_DB:-ai_studio}
+      SECRET_KEY: ${SECRET_KEY:-replace-with-a-random-secret-key}
+      REDIS_URL: redis://redis:6379/0
+      SESSION_TTL_HOURS: ${SESSION_TTL_HOURS:-168}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-}
+      DIGITAL_HUMAN_PROVIDER: ${DIGITAL_HUMAN_PROVIDER:-mock}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      DASHSCOPE_REGION: ${DASHSCOPE_REGION:-cn-beijing}
+      TTS_PROVIDER: ${TTS_PROVIDER:-mock}
+      TTS_API_KEY: ${TTS_API_KEY:-}
+      PAYMENT_PROVIDER: ${PAYMENT_PROVIDER:-mock}
+      STORAGE_PROVIDER: ${STORAGE_PROVIDER:-local}
+      LOCAL_STORAGE_PATH: ${LOCAL_STORAGE_PATH:-./storage}
+    volumes:
+      - ../apps/api:/app
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A app.core.celery_app.celery_app worker --loglevel=info
+
+  web:
+    build:
+      context: ../apps/web
+    environment:
+      API_INTERNAL_URL: http://api:8000
+    ports:
+      - "3000:3000"
+    volumes:
+      - ../apps/web:/app
+      - /app/node_modules
+      - /app/.next
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:
+  redis_data:
+

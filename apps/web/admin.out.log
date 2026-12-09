@@ -1,0 +1,10 @@
+
+> ai-studio-web@0.1.0 start:admin
+> next start -p 3001
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.161.1:3001
+
+ ✓ Starting...
+ ✓ Ready in 1487ms

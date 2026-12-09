@@ -1,0 +1,48 @@
+﻿
+> ai-studio-web@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+   - Experiments (use with caution):
+     · cpus: 1
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.2s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                      127 B         103 kB
+├ ○ /_not-found                            992 B         104 kB
+├ ƒ /admin                                9.7 kB         116 kB
+├ ƒ /admin/login                         4.16 kB         110 kB
+├ ƒ /admin/register                      3.96 kB         110 kB
+├ ƒ /apps                                7.54 kB         114 kB
+├ ƒ /assets                              4.77 kB         108 kB
+├ ƒ /avatar                               8.1 kB         111 kB
+├ ƒ /billing                               162 B         107 kB
+├ ƒ /catalog                             5.72 kB         112 kB
+├ ƒ /credits                               162 B         107 kB
+├ ƒ /dashboard                           4.99 kB         111 kB
+├ ƒ /detail/[jobId]                       7.2 kB         113 kB
+├ ○ /icon.svg                                0 B            0 B
+├ ƒ /login                               3.75 kB         110 kB
+├ ƒ /products                            9.53 kB         112 kB
+├ ƒ /profile                               159 B         107 kB
+└ ƒ /register                            3.75 kB         110 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-73938ce8a8eac1ad.js       46.6 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)          1.99 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
